@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form Registrasi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <form id="form" novalidate>
+      <h1>Buat Akun</h1>
+      <label>Nama<input id="nama" type="text" placeholder="Nama lengkap"><small></small></label>
+      <label>Email<input id="email" type="email" placeholder="nama@email.com"><small></small></label>
+      <label>Kata Sandi<input id="password" type="password"><small></small></label>
+      <div class="strength"><div id="bar"></div></div>
+      <p id="teks"></p>
+      <label>Konfirmasi Kata Sandi<input id="konfirmasi" type="password"><small></small></label>
+      <label>Tanggal Lahir<input id="lahir" type="date"><small></small></label>
+      <button id="daftar" disabled>Daftar</button>
+      <p id="sukses"></p>
+    </form>
+  </main>
+  <footer>034 | Aldin Pandya Syahputra</footer>
+  <script src="script.js"></script>
+</body>
+</html>
